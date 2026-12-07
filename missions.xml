@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<missionData updated="2026-11-30">
+  <mission id="apollo-11">
+    <name>Apollo 11</name><destination>Moon</destination><agency>NASA</agency>
+    <launchDate>1969-07-16</launchDate><status>Historic</status>
+    <summary>First crewed landing on the Moon.</summary>
+  </mission>
+  <mission id="perseverance">
+    <name>Perseverance</name><destination>Mars</destination><agency>NASA</agency>
+    <launchDate>2020-07-30</launchDate><status>Exploring</status>
+    <summary>Rover studying an ancient Martian lakebed.</summary>
+  </mission>
+  <mission id="james-webb">
+    <name>James Webb Space Telescope</name><destination>Deep space</destination><agency>NASA, ESA, CSA</agency>
+    <launchDate>2021-12-25</launchDate><status>Observing</status>
+    <summary>Infrared observatory studying the early universe.</summary>
+  </mission>
+  <mission id="voyager-1">
+    <name>Voyager 1</name><destination>Deep space</destination><agency>NASA</agency>
+    <launchDate>1977-09-05</launchDate><status>In contact</status>
+    <summary>Spacecraft exploring interstellar space.</summary>
+  </mission>
+  <mission id="curiosity">
+    <name>Curiosity</name><destination>Mars</destination><agency>NASA</agency>
+    <launchDate>2011-11-26</launchDate><status>Exploring</status>
+    <summary>Rover investigating the geology and past habitability of Mars.</summary>
+  </mission>
+  <mission id="artemis-i">
+    <name>Artemis I</name><destination>Moon</destination><agency>NASA</agency>
+    <launchDate>2022-11-16</launchDate><status>Complete</status>
+    <summary>Uncrewed Orion spacecraft test flight around the Moon.</summary>
+  </mission>
+</missionData>

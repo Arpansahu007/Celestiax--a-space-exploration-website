@@ -1,0 +1,151 @@
+/* Simple CSS using selectors, box model, and Flexbox */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: midnightblue;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: lightblue;
+}
+
+header, footer {
+  padding: 16px;
+  background-color: navy;
+  color: white;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px solid steelblue;
+  background-color: darkslateblue;
+}
+
+nav a {
+  padding: 4px 8px;
+  color: lightcyan;
+  text-decoration: none;
+}
+
+nav a.active {
+  color: gold;
+  font-weight: bold;
+}
+
+.nav-hidden {
+  display: none;
+}
+
+main {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: darkslateblue;
+  border: 1px solid steelblue;
+}
+
+p, li {
+  color: lightcyan;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+.space-image {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  margin: 12px 0;
+  border: 2px solid steelblue;
+}
+
+.image-caption {
+  color: lightsteelblue;
+  font-size: 14px;
+}
+
+button, input {
+  margin: 4px;
+  padding: 8px;
+  border: 1px solid gray;
+}
+
+button {
+  background-color: gold;
+  color: midnightblue;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  border: 1px solid steelblue;
+  text-align: left;
+}
+
+th {
+  background-color: steelblue;
+}
+
+fieldset {
+  margin: 12px 0;
+  border: 1px solid lightsteelblue;
+}
+
+label {
+  margin-right: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+.error-message {
+  color: red;
+}
+
+.success-message {
+  color: green;
+}
+
+#xml-output {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: navy;
+}
+
+footer a {
+  color: lightcyan;
+}
+
+footer {
+  text-align: center;
+}

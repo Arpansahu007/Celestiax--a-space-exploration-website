@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Celestiax</title>
+  <link rel="stylesheet" href="C:\Users\Arpan Sahu\Downloads\webtechproject2\style.css">
+  <script src="C:\Users\Arpan Sahu\Downloads\webtechproject2\script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Celestiax: Explore space beyond it</h1>
+    <button id="menu-button">Show or hide menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a class="active" aria-current="page" href="index.html">Home</a>
+      <a href="missions.html">Missions</a>
+      <a href="satellites.html">Satellites</a>
+      <a href="astronauts.html">Astronauts</a>
+      <a href="learn.html">Learn</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Explore space, one page at a time</h2>
+      <p>Read about space missions, satellites, astronauts, and the solar system.</p>
+    </section>
+
+    <section>
+      <h2>Choose a topic</h2>
+      <p>Each section introduces one part of space exploration.</p>
+      <ul>
+        <li><a href="missions.html">Space missions</a> — learn how spacecraft visit the Moon, Mars, and beyond.</li>
+        <li><a href="satellites.html">Satellites and space telescopes</a> — see how machines study Earth and space.</li>
+        <li><a href="astronauts.html">Astronauts</a> — meet people who travelled beyond Earth.</li>
+        <li><a href="learn.html">Space facts and quiz</a> — review a few basic ideas and test your knowledge.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Featured mission</h2>
+      <p>Apollo 11 carried the first people to land on the Moon.</p>
+      <a href="https://en.wikipedia.org/wiki/Apollo_11" target="_blank" rel="noopener">
+        <img class="space-image" src="https://images-assets.nasa.gov/image/as11-40-5875/as11-40-5875~large.jpg" alt="Astronaut Buzz Aldrin standing on the Moon during Apollo 11">
+      </a>
+      <p class="image-caption">Click the Moon photograph to read about Apollo 11.</p>
+      <p><a href="https://en.wikipedia.org/wiki/Apollo_11" target="_blank" rel="noopener">Apollo 11 on Wikipedia</a></p>
+    </section>
+
+    <section>
+      <h2>XML example</h2>
+      <p>This section shows how a mission can be stored as named XML elements.</p>
+      <button id="load-xml">Show an XML example</button>
+      <div id="xml-output" aria-live="polite"></div>
+      <p><a href="missions.xml">Open the full missions XML file</a></p>
+    </section>
+  </main>
+
+  <footer><p>Celestiax: — a simple space guide.</p></footer>
+</body>
+</html>
